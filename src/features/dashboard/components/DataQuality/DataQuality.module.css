@@ -1,0 +1,98 @@
+.quality > summary {
+  padding: 16px 20px;
+}
+
+.quality p {
+  padding: 0 20px 14px;
+  font-size: 13px;
+}
+
+.quality table {
+  border-collapse: collapse;
+  table-layout: fixed;
+  width: 100%;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.quality th,
+.quality td {
+  padding: 10px 20px;
+  vertical-align: top;
+  border-top: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.quality th {
+  background: #f7f9fc;
+  color: #516079;
+  font-size: 12px;
+  font-weight: 550;
+}
+
+.quality th:first-child {
+  width: 13%;
+}
+
+.quality th:nth-child(2) {
+  width: 21%;
+}
+
+.quality th:nth-child(3) {
+  width: 26%;
+}
+
+.quality td summary {
+  color: var(--blue);
+  font-weight: 550;
+  line-height: 25px;
+}
+
+.quality pre {
+  background: #f5f7f9;
+  padding: 10px;
+  margin: 4px 0;
+  white-space: pre-wrap;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .quality > summary {
+    padding: 14px;
+  }
+  .quality p {
+    padding: 0 14px 12px;
+  }
+  .quality table,
+  .quality tbody,
+  .quality tr {
+    display: block;
+  }
+  .quality thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .quality tr {
+    border-top: 1px solid var(--border);
+    padding: 10px 14px;
+  }
+  .quality td {
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr);
+    padding: 3px 0;
+    border: none;
+  }
+  .quality td::before {
+    content: attr(data-label);
+    color: #516079;
+    font-size: 12px;
+  }
+  .quality pre {
+    font-size: 11px;
+  }
+}

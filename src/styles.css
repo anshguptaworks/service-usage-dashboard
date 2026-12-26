@@ -1,0 +1,211 @@
+:root {
+  scrollbar-gutter: stable;
+  font-family: "Inter Variable", sans-serif;
+  color: #152138;
+  background: #f5f7f9;
+  --border: #dce3ed;
+  --blue: #2059a6;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 27px;
+  letter-spacing: -0.045em;
+  font-weight: 680;
+}
+
+h2 {
+  font-size: 17px;
+  letter-spacing: -0.025em;
+  font-weight: 640;
+}
+
+p {
+  line-height: 1.55;
+  color: #56647b;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  gap: 9px;
+  border-radius: 6px;
+  background: white;
+  border: 1px solid var(--border);
+  padding: 0 13px;
+  cursor: pointer;
+  font-weight: 550;
+}
+
+button:hover {
+  border-color: #9fb0ce;
+  color: #244eac;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.primary {
+  background: var(--blue);
+  color: white;
+}
+
+.primary:hover {
+  background: #1749c1;
+  color: white;
+}
+
+svg.lucide {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+header {
+  background: white;
+  border-bottom: 1px solid var(--border);
+}
+
+main,
+header > div {
+  width: min(1160px, 92%);
+  margin: auto;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+header > div {
+  height: 56px;
+}
+
+.title {
+  font-size: 18px;
+  letter-spacing: -0.025em;
+  font-weight: 650;
+}
+
+.snapshot {
+  font-size: 13px;
+  color: #516077;
+  gap: 8px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  padding: 22px 0 40px;
+}
+
+.heading {
+  margin-bottom: 4px;
+}
+
+.heading p {
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.partial {
+  color: #87520e;
+}
+
+.panel {
+  background: white;
+  border: 1px solid #d9dfe7;
+  border-radius: 6px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.empty {
+  padding: 40px 12px;
+  text-align: center;
+  color: #53627a;
+}
+
+.empty button {
+  margin: 8px;
+}
+
+dialog {
+  border: none;
+  border-radius: 6px;
+  padding: 23px;
+  color: inherit;
+  width: min(375px, 94vw);
+}
+
+dialog::backdrop {
+  background: #09162b66;
+}
+
+@media (max-width: 760px) {
+  main {
+    padding-top: 20px;
+    gap: 13px;
+  }
+  header > div.row {
+    height: auto;
+    padding: 12px 0;
+    gap: 4px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .snapshot {
+    font-size: 12px;
+  }
+  h1 {
+    font-size: 25px;
+  }
+  .heading p {
+    font-size: 12px;
+  }
+  .heading {
+    gap: 15px;
+  }
+}
+
+@font-face {
+  font-family: "Inter Variable";
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("@fontsource-variable/inter/files/inter-latin-wght-normal.woff2")
+    format("woff2");
+}

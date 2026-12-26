@@ -1,0 +1,70 @@
+.select {
+  width: 176px;
+  position: relative;
+}
+
+.select button {
+  width: 100%;
+  justify-content: space-between;
+}
+
+.select button[aria-expanded="true"] {
+  border-color: var(--blue);
+}
+
+.select ul {
+  position: absolute;
+  top: calc(100% + 5px);
+  z-index: 10;
+  width: 100%;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-shadow: 0 5px 16px #14203116;
+}
+
+.select ul[data-above="true"] {
+  top: auto;
+  bottom: calc(100% + 5px);
+}
+
+.select li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  min-height: 35px;
+  padding: 6px 9px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.select li:hover {
+  background: #f1f4f8;
+}
+
+.select li[data-active="true"] {
+  background: #e7effa;
+  outline: 1px solid #829cc2;
+  outline-offset: -1px;
+}
+
+.select li[aria-selected="true"],
+.select li[aria-selected="true"] svg {
+  font-weight: 600;
+  color: var(--blue);
+}
+
+@media (max-width: 560px) {
+  .select {
+    flex: 1;
+  }
+  .select li {
+    min-height: 40px;
+  }
+}

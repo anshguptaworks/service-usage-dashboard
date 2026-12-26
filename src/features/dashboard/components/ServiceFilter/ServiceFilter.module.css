@@ -1,0 +1,39 @@
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filters svg {
+  color: #52637b;
+}
+
+.filters form {
+  display: grid;
+  gap: 18px;
+}
+
+.filters form label {
+  display: grid;
+  gap: 6px;
+}
+
+.filters input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+@media (max-width: 560px) {
+  .filters {
+    width: 100%;
+  }
+  .dateTrigger {
+    width: 100%;
+  }
+
+  .dateTrigger svg:last-child {
+    margin-left: auto;
+  }
+}
